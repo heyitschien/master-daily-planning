@@ -7,7 +7,7 @@ Central hub for daily tasks, ongoing work, and life admin. Tracked in [Linear](h
 | Resource | URL |
 |----------|-----|
 | GitHub | https://github.com/heyitschien/master-daily-planning |
-| Linear project | _added after project creation_ |
+| Linear project | https://linear.app/heyitschien/project/master-daily-planning-722db9a143c3 |
 
 ## Structure
 
